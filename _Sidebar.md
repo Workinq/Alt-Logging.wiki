@@ -7,3 +7,4 @@
     * [Configuration](https://github.com/Workinq/Alt-Logging/wiki/Configuration)
   * [Console Client](https://github.com/Workinq/Alt-Logging/wiki)
     * [Remote Control](https://github.com/Workinq/Alt-Logging/wiki/Remote-Control)
+    * [Script Scheduler](https://github.com/Workinq/Alt-Logging/wiki/Script-Scheduler)
