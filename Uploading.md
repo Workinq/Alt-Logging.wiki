@@ -15,4 +15,4 @@ Now that you're inside Linux's [GNU nano](https://www.nano-editor.org) text edit
 2. `Y` - You will be prompted with a message asking if you want to save the file.
 3. `Enter` - You will then need to enter the filename to save it as, since you already specified one when opening the text editor, it's already there for you so you don't need to make any changes.
 
-Congrats! You've finished creating/uploading the script to your server. Head over to the installation page where you will learn how to add all necessary permissions to the script and also learn how to use it.
+Congrats! You've finished creating/uploading the script to your server. Head over to the [installation page](https://github.com/Workinq/Alt-Logging/wiki/Installing) where you will learn how to add all necessary permissions to the script and also learn how to use it.
