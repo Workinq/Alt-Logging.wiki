@@ -5,3 +5,5 @@
     * [Permissions](https://github.com/Workinq/Alt-Logging/wiki/Permissions)
     * [Installing](https://github.com/Workinq/Alt-Logging/wiki/Installing)
     * [Configuration](https://github.com/Workinq/Alt-Logging/wiki/Configuration)
+  * [Console Client](https://github.com/Workinq/Alt-Logging/wiki)
+    * [Remote Control](https://github.com/Workinq/Alt-Logging/wiki/Remote-Control)
