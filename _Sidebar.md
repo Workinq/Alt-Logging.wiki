@@ -4,3 +4,4 @@
     * [Uploading](https://github.com/Workinq/Alt-Logging/wiki/Uploading)
     * [Permissions](https://github.com/Workinq/Alt-Logging/wiki/Permissions)
     * [Installing](https://github.com/Workinq/Alt-Logging/wiki/Installing)
+    * [Configuration](https://github.com/Workinq/Alt-Logging/wiki/Configuration)
