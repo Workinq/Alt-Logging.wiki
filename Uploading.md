@@ -1,4 +1,3 @@
-## Uploading
 Firstly let's create a folder to place the script inside of, this will make it easier to find and edit all of the files that both you and the script will be creating. To create a new folder, use the following command: `mkdir alts`.  You can call this folder whatever you want, throughout the wiki I'm going to be calling it `alts`.
 
 After downloading the script you will need to upload it to the machine you will be using it on. If you are going to use it on your current computer then you can skip ahead.
