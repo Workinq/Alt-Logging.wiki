@@ -1,4 +1,5 @@
   * [Home](https://github.com/Workinq/Alt-Logging/wiki)
+  * [Files](https://github.com/Workinq/Alt-Logging/Alt-File)
   * [Alt Script](https://github.com/Workinq/Alt-Logging/wiki)
     * [Downloading](https://github.com/Workinq/Alt-Logging/wiki/Downloading)
     * [Uploading](https://github.com/Workinq/Alt-Logging/wiki/Uploading)
