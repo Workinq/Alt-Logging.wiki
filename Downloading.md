@@ -2,4 +2,4 @@ First thing's first, you need to download the script. To do so you can either do
 
 Once the file has finished downloading, you will have to unzip it and there you will have the `launch.sh` file.
 
-Now head over to the [uploading](https://github.com/Workinq/Alt-Logging/wiki/Uploading) page where you will find useful information on how to upload the script to your machine.
+Now head over to the [uploading page](https://github.com/Workinq/Alt-Logging/wiki/Uploading) where you will find useful information on how to upload the script to your machine.
